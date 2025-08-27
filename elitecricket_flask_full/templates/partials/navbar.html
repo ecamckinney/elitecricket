@@ -1,0 +1,16 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="{{ url_for('home') }}"><img src="{{ url_for('static', filename='img/logo.png') }}" height="36" class="me-2">Elite Cricket</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        {% for label, endpoint in nav_links %}
+        <li class="nav-item"><a class="nav-link {% if request.endpoint==endpoint %}active{% endif %}" href="{{ url_for(endpoint) }}">{{ label }}</a></li>
+        {% endfor %}
+        <li class="nav-item"><a class="btn btn-primary ms-2" href="{{ url_for('register') }}">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>

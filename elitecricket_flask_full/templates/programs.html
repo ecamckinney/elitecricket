@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Programs</h1>
+    <div class="row g-4">
+      {% for p in programs %}
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5>{{ p.title }}</h5><p>{{ p.desc }}</p></div></div></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

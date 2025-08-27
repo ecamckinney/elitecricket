@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Testimonials</h1>
+    <div class="row g-3">
+      {% if testimonials %}
+        {% for t in testimonials %}
+        <div class="col-md-4"><div class="card p-3"><p>{{ t.message }}</p><div class="fw-bold">— {{ t.name }}</div></div></div>
+        {% endfor %}
+      {% else %}
+        <p>No testimonials yet. Add some in data/testimonials.json</p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}

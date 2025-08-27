@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Register</h1>
+    {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}{% for cat,msg in messages %}<div class="alert alert-success">{{ msg }}</div>{% endfor %}{% endif %}{% endwith %}
+    <form method="post" class="row g-3">
+      <div class="col-md-6"><label class="form-label">Name</label><input class="form-control" name="name" required></div>
+      <div class="col-md-2"><label class="form-label">Age</label><input class="form-control" name="age" required></div>
+      <div class="col-md-4"><label class="form-label">Program</label><select class="form-select" name="program"><option>Beginners</option><option>Intermediate</option><option>High Performance</option></select></div>
+      <div class="col-md-6"><label class="form-label">Parent/Guardian</label><input class="form-control" name="parent"></div>
+      <div class="col-md-6"><label class="form-label">Phone</label><input class="form-control" name="phone"></div>
+      <div class="col-12"><label class="form-label">Email</label><input class="form-control" name="email" type="email"></div>
+      <div class="col-12"><button class="btn btn-primary" type="submit">Submit Registration</button></div>
+    </form>
+  </div>
+</section>
+{% endblock %}

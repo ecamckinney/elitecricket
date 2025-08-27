@@ -1,0 +1,2 @@
+body{font-family:Arial,Helvetica,sans-serif}
+.hero{height:60vh;background:linear-gradient(45deg,rgba(13,110,253,0.6),rgba(25,135,84,0.6)), url('/static/img/flyer.jpg') center/cover no-repeat; color:white; display:flex; align-items:center; text-align:center;}

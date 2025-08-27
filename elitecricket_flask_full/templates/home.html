@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<header class="hero text-center text-light d-flex align-items-center">
+  <div class="container py-5">
+    <h1 class="display-4">Train Like A Pro. Play With Confidence.</h1>
+    <p class="lead">Elite Cricket Academy — McKinney, Texas</p>
+    <a class="btn btn-primary btn-lg" href="{{ url_for('programs') }}">View Programs</a>
+    <a class="btn btn-outline-light btn-lg" href="{{ url_for('register') }}">Register</a>
+  </div>
+</header>
+<section class="py-5">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>We offer comprehensive cricket coaching aimed at developing young talent...</p>
+  </div>
+</section>
+{% endblock %}

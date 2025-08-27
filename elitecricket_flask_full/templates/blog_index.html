@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Blog</h1>
+    <div class="list-group">
+      {% for p in posts %}
+        <a class="list-group-item list-group-item-action" href="{{ url_for('blog_post', slug=p.slug) }}"><h5>{{ p.title }}</h5><p class="mb-0">{{ p.excerpt }}</p></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

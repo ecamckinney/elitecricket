@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Contact</h1>
+    {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}{% for cat,msg in messages %}<div class="alert alert-success">{{ msg }}</div>{% endfor %}{% endif %}{% endwith %}
+    <div class="row">
+      <div class="col-md-7">
+        <form method="post">
+          <div class="mb-3"><label class="form-label">Name</label><input class="form-control" name="name" required></div>
+          <div class="mb-3"><label class="form-label">Email</label><input class="form-control" name="email" type="email" required></div>
+          <div class="mb-3"><label class="form-label">Phone</label><input class="form-control" name="phone"></div>
+          <div class="mb-3"><label class="form-label">Message</label><textarea class="form-control" name="message" rows="4" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+      </div>
+      <div class="col-md-5">
+        <div class="card p-3"><h5>Contact Info</h5><p>5088 Baxter Well Rd, McKinney, TX 75071<br>eca.mckinney@gmail.com<br>+1 (806) 621-1667</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
